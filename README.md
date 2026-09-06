@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Shay-2804/LeetCode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Shay-2804/LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Shay-2804/LeetCode/tree/master/0050-powx-n) |
 | [1903-largest-odd-number-in-string](https://github.com/Shay-2804/LeetCode/tree/master/1903-largest-odd-number-in-string) |
