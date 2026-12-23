@@ -1,12 +1,12 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        vector<vector<string>>answer;
         unordered_map<string,vector<string>>mpp;
-        for(auto x:strs){
-            string temp=x;
-            sort(x.begin(),x.end());
-            mpp[x].push_back(temp);
+        vector<vector<string>> answer;
+        for(auto it:strs){
+            string temp = it;
+            sort(it.begin(),it.end());
+            mpp[it].push_back(temp);
         }
         for(auto it:mpp){
             answer.push_back(it.second);
